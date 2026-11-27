@@ -1,0 +1,238 @@
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f5ff;
+    color: #393044;
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #7041a6;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #eee3ff;
+}
+
+/* Navigation */
+nav {
+    background-color: #42205f;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #ffc8e5;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 1px solid #e5d8f5;
+    outline: 1px solid transparent;
+    outline-offset: 4px;
+}
+
+/* ID Selector */
+#home {
+    background-color: #7041a6;
+    color: white;
+}
+
+/* Welcome Section */
+.welcome {
+    background-color: #eee5fa;
+}
+
+/* Headings */
+h2 {
+    color: #7041a6;
+    font-size: 2rem;
+}
+
+h3 {
+    color: #8a4fa8;
+}
+
+/* Class Selector */
+.highlight {
+    color: #c04483;
+    font-weight: bold;
+}
+
+/* Course Boxes */
+.course-box {
+    float: left;
+    width: 30%;
+    min-height: 130px;
+    padding: 15px;
+    margin: 1%;
+    background-color: #f0e5fa;
+    border: 2px solid #9b72c7;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Clear */
+.clear {
+    clear: both;
+}
+
+/* Image */
+img {
+    width: 400px;
+    height: 250px;
+    object-fit: cover;
+    outline: 2px solid #7041a6;
+    outline-offset: 5px;
+    margin: 10px;
+}
+
+/* Video and Iframe */
+video,
+iframe {
+    max-width: 100%;
+    margin: 10px;
+}
+
+/* Audio */
+audio {
+    margin: 10px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #cbb6e3;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #7041a6;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f2eafa;
+}
+
+/* Form */
+form {
+    width: 60%;
+    padding: 20px;
+    border: 2px solid #9b72c7;
+    margin: 10px auto;
+    background-color: #fbf8ff;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    width: 150px;
+}
+
+input,
+select,
+textarea {
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+    border: 1px solid #cbb6e3;
+    border-radius: 4px;
+}
+
+/* Submit and Reset Buttons */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #7041a6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #c04483;
+}
+
+/* Float Boxes */
+.float-box {
+    float: left;
+    width: 40%;
+    height: 120px;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #9b72c7;
+    background-color: #eee5fa;
+}
+
+/* Canvas */
+canvas {
+    background-color: #f0e5fa;
+    border: 2px solid #7041a6;
+}
+
+/* Footer */
+footer {
+    background-color: #42205f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    .course-box,
+    .float-box {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
